@@ -65,7 +65,15 @@ git push -u origin type/name
 ```
 4. Then open a PR (Pull Request) if you are done.
 5. Merge to main according to team rules and permissions.
-6. 
+
+#### If you want to merge
+```bash
+git checkout main
+git pull origin main
+git merge feat/image-upload-ui
+git push origin main
+```
+
 #### If you need to back out before the merge.
 You can easily come back because your main is untouched.
 ```bash
