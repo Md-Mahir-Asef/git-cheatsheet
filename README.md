@@ -48,6 +48,12 @@ Changes not staged for commit:
 no changes added to commit (use "git add" and/or "git commit -a")
 ```
 
+### Restore
+Restore to the last commit or remove uncommited changes:
+```bash
+git reset --hard HEAD
+```
+
 ## Git Workflows
 ### Git Branch Workflow
 1. Check out from the current branch and create a new branch. 
