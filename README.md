@@ -93,3 +93,6 @@ You can also delete the previous branch.
 ```bash
 git branch -D type/name
 ```
+
+## Merge Conflicts
+A merge conflict happens when 2 branches change the code in a single line.
