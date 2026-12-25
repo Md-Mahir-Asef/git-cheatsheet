@@ -95,6 +95,20 @@ git branch -D type/name
 ```
 
 ## Merge Conflicts
-A merge conflict happens when 2 branches change the code in a single line.
+A merge conflict happens when 2 branches change the code in a single line. The best practice is to resolve merge conflicts in VS Code.
 ##### Current Change --> Code on my computer 
 ##### Incoming Change --> Code that I upstreamed or pulled from the git repo.
+If you want to merge from both, then just remove the following symbols and then git add, commit and push accordingly.
+```bash
+<<<<<<<< HEAD (Current Change)
+<Codes>
+=============================
+<Codes>
+>>>>>>>> 42j4h32 Changes (Incoming change)
+```
+But you have to push forcefully.
+```bash
+git add .
+git commit -m "Comment"
+git push -f -u origin <branchname>
+```
