@@ -96,3 +96,5 @@ git branch -D type/name
 
 ## Merge Conflicts
 A merge conflict happens when 2 branches change the code in a single line.
+##### Current Change --> Code on my computer 
+##### Incoming Change --> Code that I upstreamed or pulled from the git repo.
